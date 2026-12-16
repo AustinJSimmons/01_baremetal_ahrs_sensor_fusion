@@ -1,0 +1,28 @@
+# Build artifacts
+build/
+cmake-build-*/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# IDE & Editor
+.vscode/.browse.c_cpp.db*
+.settings/
+*.launch
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logic analyzer / large captures (keep small curated PNGs in docs/captures/)
+*.sr
+*.sal
+*.csv.gz
