@@ -17,6 +17,7 @@ add_executable(ahrs.elf
     app/main.c
     core/startup/startup_stm32f446retx.s
     core/cmsis/Device/ST/STM32F4xx/Source/system_stm32f4xx.c
+    core/clock.c
 )
 
 target_compile_options(ahrs.elf PRIVATE ${CPU_FLAGS} -Wall -Wextra -Werror -ffunction-sections -fdata-sections -g3 -O0) # Tells GCC to FPU instructions and pass float args in Cortex-M4 FPU regs (s0-s15)
@@ -31,6 +32,7 @@ target_link_options(ahrs.elf PRIVATE
 ) # Tells arm-none-eabi-gcc which variant of libc/libm/libgcc to pick
 
 target_include_directories(ahrs.elf PRIVATE
+    core
     core/cmsis/Include
     core/cmsis/Device/ST/STM32F4xx/Include
 )
