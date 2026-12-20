@@ -7,4 +7,4 @@ set(CMAKE_OBJCOPY arm-none-eabi-objcopy) # Tool to convert .elf to .bin and .hex
 set(CMAKE_SIZE arm-none-eabi-size) # Tool that prints Flash/RAM usage
 set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER) # Run host build tools from windows
 set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY) # Prevent accidental link windows .lib/.a files
-set(CMAKE_FIND_ROOT_PATH__MODE_INCLUDE ONLY) # Prevent accidental include windows host headers
+set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY) # Prevent accidental include windows host headers
